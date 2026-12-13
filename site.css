@@ -543,6 +543,22 @@ h2 {
   font-size: 0.8125rem;
   font-weight: 500;
 }
+/* A store the game is out on: the whole pill is the link. */
+.stores .live {
+  padding: 0;
+  background: var(--violet);
+  box-shadow: none;
+}
+.stores .live a {
+  display: block;
+  padding: 10px 18px;
+  border-radius: inherit;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.15s;
+}
+.stores .live a:hover { background: var(--violet-deep); }
+.stores .live span { color: #f1eeff; }
 
 .hero-shots img {
   border-color: #fff;
@@ -609,11 +625,13 @@ h2 {
 }
 .closing .links {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 12px 28px;
+  max-width: none;
   margin: 0;
 }
-.closing .links a { color: var(--glow); font-weight: 600; }
+.closing .links a:not(.button) { color: var(--glow); font-weight: 600; }
 
 /* ---- Privacy policy: a plain page for reading -------------------------------- */
 
